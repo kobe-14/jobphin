@@ -35,11 +35,3 @@ Start the server
 ```bash
   npm run dev
 ```
-
-
-## Demo
-
-https://master--musical-cassata-eaabb4.netlify.app
-
-
-
